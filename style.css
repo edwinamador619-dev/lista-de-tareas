@@ -107,8 +107,6 @@ h1 {
   background-color: #e2e8f0;
   border-radius: 8px;
 }
-
-/* Encabezado solicitado en la lista de cotejo */
 .app-header { text-align: center; margin-bottom: 1.5rem; }
 .app-title { display: flex; align-items: center; justify-content: center; gap: .65rem; }
 .app-title h1 { margin-bottom: 0; }
