@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📝 TO DO LIST | Edwin Salvador Amador - 5F</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="app-header">
+      <div class="app-title"><span class="app-icon" aria-hidden="true">📝</span><h1>Lista de Tareas</h1></div>
+      <p class="student-info">Edwin Salvador Amador · Grupo 5F</p>
+    </header>
+    <form id="form">
+      <input id="input" type="text" placeholder="Escribe una tarea" autocomplete="off">
+      <button type="submit">Agregar</button>
+    </form>
+
+    <div id="task-list"></div>
+  </main>
+
+  <template id="template">
+    <div class="task-main yellow">
+      <p></p>
+      <div class="task-actions">
+        <button type="button" class="task-check-icon task-action-btn block">✓</button>
+        <button type="button" class="task-undo-icon task-action-btn none">↶</button>
+        <button type="button" class="task-trash-icon task-action-btn block">✕</button>
+      </div>
+    </div>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+:root {
+  --main-color: #1e293b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: #f8fafc;
+  color: var(--main-color);
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+#form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+#input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+#form button {
+  padding: 0.75rem 1.25rem;
+  background-color: var(--main-color);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.task-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 10px;
+  gap: 1rem;
+}
+
+.yellow {
+  background-color: #facc15;
+}
+
+.green {
+  background-color: #4ade80;
+}
+
+.none {
+  display: none;
+}
+
+.block {
+  display: block;
+}
+
+.line-through {
+  text-decoration: line-through;
+}
+
+.task-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.task-action-btn {
+  width: 40px;
+  height: 36px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  border: 1px solid var(--main-color);
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.alert {
+  text-align: center;
+  padding: 1rem;
+  background-color: #e2e8f0;
+  border-radius: 8px;
+}
+
+/* Encabezado solicitado en la lista de cotejo */
+.app-header { text-align: center; margin-bottom: 1.5rem; }
+.app-title { display: flex; align-items: center; justify-content: center; gap: .65rem; }
+.app-title h1 { margin-bottom: 0; }
+.app-icon { font-size: 2rem; }
+.student-info { margin-top: .45rem; color: #64748b; font-size: .95rem; }
